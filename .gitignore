@@ -1,0 +1,6 @@
+# vscode files
+.vscode
+
+# executable files and object files
+**/*.o
+**/*.exe
